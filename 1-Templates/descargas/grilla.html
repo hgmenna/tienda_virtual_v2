@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        /* Estilos para la grilla */
+        .tournament-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr); /* Dos columnas */
+            gap: 10px; /* Espacio entre los elementos */
+        }
+
+        .match {
+            border: 1px solid #ccc;
+            padding: 10px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="tournament-grid">
+        <!-- Cuartos de final -->
+        <div class="match">
+            <p>Participante 1</p>
+            <p>vs</p>
+            <p>Participante 2</p>
+        </div>
+        <div class="match">
+            <p>Participante 3</p>
+            <p>vs</p>
+            <p>Participante 4</p>
+        </div>
+
+        <!-- Semifinales -->
+        <div class="match">
+            <p>Ganador 1</p>
+            <p>vs</p>
+            <p>Ganador 2</p>
+        </div>
+
+        <!-- Final -->
+        <div class="match">
+            <p>Ganador Semifinal 1</p>
+            <p>vs</p>
+            <p>Ganador Semifinal 2</p>
+        </div>
+    </div>
+</body>
+</html>
