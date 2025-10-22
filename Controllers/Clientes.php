@@ -23,7 +23,7 @@ class Clientes extends Controllers{
 		$data['page_title'] = "CLIENTES <small>Tienda Virtual</small>";
 		$data['page_name'] = "clientes";
 		$data['page_functions_js'] = "functions_clientes.js";
-		$this->views->getView($this,"clientes",$data);
+		$this->Views->getView($this,"clientes",$data);
 	}
 
 	public function setCliente(){
